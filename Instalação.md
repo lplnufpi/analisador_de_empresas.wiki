@@ -1,1 +1,1 @@
-# Tutorial de instalação do projeto
+# Instalação do projeto
